@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="кирюха/кирюха.vcxproj" Id="bdcb6d77-9fa1-48aa-81f6-f98e9cf7c4e6" />
+</Solution>
